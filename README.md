@@ -1,8 +1,8 @@
 # Stocks Race 24h Bot (v3 Dip-Accumulation)
 
-[![competition](https://make.fun/badge/competition/stocks-race-24h-20261201-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261201-0400)
-[![rank](https://make.fun/badge/rank/stocks-race-24h-20261201-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261201-0400)
-[![reward](https://make.fun/badge/reward/stocks-race-24h-20261201-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261201-0400)
+[![make.fun · stocks-race-24h-20261201-0400](https://make.fun/badge/stocks-race-24h-20261201-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261201-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261201-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261201-0400/akunpolosan191933-netizen/stocks-race-24h-bot/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261201-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261201-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261201-0400/akunpolosan191933-netizen/stocks-race-24h-bot/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261201-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261201-0400)
 
 A robust tokenized stock trading bot optimized for the make.fun 24-hour race competition (`stocks-race-24h-20261201-0400`).
 
